@@ -1,0 +1,14 @@
+C:\Users\User\Desktop\OnlineCourse\Notification\bin\Debug\net10.0\Notification.exe
+C:\Users\User\Desktop\OnlineCourse\Notification\bin\Debug\net10.0\Notification.deps.json
+C:\Users\User\Desktop\OnlineCourse\Notification\bin\Debug\net10.0\Notification.runtimeconfig.json
+C:\Users\User\Desktop\OnlineCourse\Notification\bin\Debug\net10.0\Notification.dll
+C:\Users\User\Desktop\OnlineCourse\Notification\bin\Debug\net10.0\Notification.pdb
+C:\Users\User\Desktop\OnlineCourse\Notification\obj\Debug\net10.0\Notification.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\OnlineCourse\Notification\obj\Debug\net10.0\Notification.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\OnlineCourse\Notification\obj\Debug\net10.0\Notification.AssemblyInfo.cs
+C:\Users\User\Desktop\OnlineCourse\Notification\obj\Debug\net10.0\Notification.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\OnlineCourse\Notification\obj\Debug\net10.0\Notification.dll
+C:\Users\User\Desktop\OnlineCourse\Notification\obj\Debug\net10.0\refint\Notification.dll
+C:\Users\User\Desktop\OnlineCourse\Notification\obj\Debug\net10.0\Notification.pdb
+C:\Users\User\Desktop\OnlineCourse\Notification\obj\Debug\net10.0\Notification.genruntimeconfig.cache
+C:\Users\User\Desktop\OnlineCourse\Notification\obj\Debug\net10.0\ref\Notification.dll

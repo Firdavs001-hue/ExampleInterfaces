@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Interfaces/Interfaces.csproj" />
+  <Project Path="Notification/Notification.csproj" />
+</Solution>
